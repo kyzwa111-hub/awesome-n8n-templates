@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "Gmail & Email Automation Templates for n8n | Awesome n8n Templates"
-description: "9 n8n email automation templates for Gmail, Outlook, and IMAP. AI-powered email labeling, phishing detection, auto-reply drafts, and daily news delivery."
+description: "10 n8n email automation templates for Gmail, Outlook, and IMAP. AI-powered email labeling, phishing detection, auto-reply drafts, and daily news delivery."
 ---
 
 <nav class="breadcrumb"><a href="{{ site.baseurl }}/">Home</a> / Gmail & Email Automation</nav>
 
 # What n8n templates are available for Gmail and email automation?
 
-This collection includes 9 email automation templates for n8n covering Gmail, Outlook, and IMAP. Templates range from AI-powered email labeling and categorization with OpenAI to phishing detection, auto-reply drafting, and daily financial news delivery. Ideal for operations, security, and executive teams looking to streamline email management.
+This collection includes 10 email automation templates for n8n covering Gmail, Outlook, and IMAP. Templates range from AI-powered email labeling and categorization with OpenAI to phishing detection, auto-reply drafting, and daily financial news delivery. Ideal for operations, security, and executive teams looking to streamline email management.
 
 <a href="https://n8n.partnerlinks.io/h1pwwf5m4toe" class="cta-button">Start an n8n Cloud Trial -- Automate Your Email</a>
 <br />
@@ -27,6 +27,7 @@ This collection includes 9 email automation templates for n8n covering Gmail, Ou
 | [Auto Categorise Outlook Emails with AI](https://github.com/enescingoz/awesome-n8n-templates/blob/main/Gmail_and_Email_Automation/Auto%20Categorise%20Outlook%20Emails%20with%20AI.json) | Automatically categorizes Outlook emails using AI. Moves messages to folders and assigns categories based on content. | Ops |
 | [Microsoft Outlook AI Email Assistant with Monday and Airtable](https://github.com/enescingoz/awesome-n8n-templates/blob/main/Gmail_and_Email_Automation/Microsoft%20Outlook%20AI%20Email%20Assistant%20with%20contact%20support%20from%20Monday%20and%20Airtable.json) | AI-powered assistant for Outlook that processes emails, sanitizes content, and assigns categories using rules from Airtable and Monday.com. | Ops |
 | [Receive Daily Market News from FT.com to Outlook](https://github.com/enescingoz/awesome-n8n-templates/blob/main/Gmail_and_Email_Automation/%F0%9F%93%88%20Receive%20Daily%20Market%20News%20from%20FT.com%20to%20your%20Microsoft%20outlook%20inbox.json) | Extracts financial news from FT.com and delivers daily updates to your Outlook inbox. | Executive |
+| [Auto-Sort Emails into Relevant Folders with AI](https://github.com/enescingoz/awesome-n8n-templates/blob/main/Gmail_and_Email_Automation/Auto-Sort%20Emails%20into%20Relevant%20Folders%20with%20AI.json) | Classifies incoming unread Gmail messages with OpenAI, creates the target label if missing, applies it, and archives the message out of the Inbox. Uncertain emails stay in the Inbox with a Needs_Review label. | Ops |
 
 ## How to Use These Templates
 

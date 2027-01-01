@@ -118,7 +118,7 @@ All automation templates in this repository were found online and are uploaded h
 
 ### What n8n templates are available for Gmail and email automation?
 
-This collection includes 9 email automation templates for n8n covering Gmail, Outlook, and IMAP. Templates range from AI-powered email labeling and categorization with OpenAI to phishing detection, auto-reply drafting, and daily financial news delivery. Ideal for operations, security, and executive teams looking to streamline email management.
+This collection includes 17 email automation templates for n8n covering Gmail, Outlook, and IMAP. Templates range from AI-powered email labeling and categorization with OpenAI to phishing detection, auto-reply drafting, and daily financial news delivery. Ideal for operations, security, and executive teams looking to streamline email management.
 
 | Title | Description | Department | Link |
 |-------|-------------|------------|------|
@@ -138,6 +138,7 @@ This collection includes 9 email automation templates for n8n covering Gmail, Ou
 | Daily Email Notification | Summarizes daily inbox emails using local LLM (Ollama) and sends notifications via Telegram or ntfy. | Ops | [Link to Template](Gmail_and_Email_Automation/Daily%20Email%20Notification.json) |
 | Website-Grounded Cold Email Writer | Fetches each lead's real website, extracts the page text, and writes a personalized cold email grounded only in that content. Flags thin or broken sites for human review instead of inventing facts. | Sales | [Link to Template](Gmail_and_Email_Automation/Website-Grounded%20Cold%20Email%20Writer.json) |
 | Inbox Rail Audit - Gmail payment rails to Google Sheets | One pass over ~13 months of Gmail receipt metadata. Groups charges by payment rail (PayPal, Apple/Apple Pay, Google Play/Pay, Stripe/Paddle, SEPA/incasso, Klarna), writes amount/last4/VERIFIED evidence to Google Sheets. No PDF download, no mailbox writes, no LLM. | Finance/Ops | [Link to Template](Gmail_and_Email_Automation/Inbox%20Rail%20Audit%20-%20Gmail%20payment%20rails%20to%20Google%20Sheets.json) |
+| Auto-Sort Emails into Relevant Folders with AI | Classifies incoming unread Gmail messages with OpenAI, creates the target folder/label if missing, applies it, and archives the message out of the Inbox. Low-confidence emails stay in the Inbox with a Needs_Review label for manual checking. | Ops | [Link to Template](Gmail_and_Email_Automation/Auto-Sort%20Emails%20into%20Relevant%20Folders%20with%20AI.json) |
 
 
 > 🚀 **Automate any workflow.** [Start an n8n Cloud trial →](https://n8n.partnerlinks.io/h1pwwf5m4toe)
